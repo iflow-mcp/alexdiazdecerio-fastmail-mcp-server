@@ -1,11 +1,11 @@
 {
-  "name": "@alexdiazdecerio/fastmail-mcp-server",
+  "name": "@iflow-mcp/alexdiazdecerio-fastmail-mcp-server",
   "version": "1.1.0",
   "description": "🚀 Professional MCP Server for Fastmail email management using JMAP API - Integrates seamlessly with Claude Desktop and other AI assistants",
   "type": "module",
   "main": "./build/index.js",
   "bin": {
-    "fastmail-mcp": "./build/index.js"
+    "iflow-mcp-alexdiazdecerio-fastmail-mcp-server": "./build/index.js"
   },
   "files": [
     "build/**/*",
